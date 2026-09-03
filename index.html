@@ -353,15 +353,9 @@
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1.2rem;
       margin-top: 0.6rem;
-    }
-
-    @media (max-width: 900px) {
-      .skills-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     .skill-block h3 {
@@ -427,16 +421,22 @@
     }
 
     .exp-list li + li {
-      margin-top: 0.9rem;
+      margin-top: 1.1rem;
     }
 
     .exp-role {
       font-weight: 700;
     }
 
+    .exp-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.1rem;
+    }
+
     .exp-body {
       color: var(--text-muted);
-      margin-top: 0.15rem;
+      margin-top: 0.35rem;
       line-height: 1.6;
     }
 
@@ -611,7 +611,7 @@
         <p class="hero-title">
           Software Engineer · Backend, Data &amp; Applied ML<br />
           <span style="font-size:0.85rem;color:var(--text-muted);">
-            MS CS @ UMass Amherst · Open to Software / Backend / ML roles
+            MS CS @ UMass Amherst · ERP Systems Analyst @ SAPDS LLC · Open to Software / Backend / Data Engineering roles
           </span>
         </p>
 
@@ -639,17 +639,17 @@
 
         <div class="hero-pill-row">
           <div class="hero-pill">Backend APIs</div>
-          <div class="hero-pill">Full-Stack Tools</div>
-          <div class="hero-pill">Applied ML / NLP</div>
-          <div class="hero-pill">Data Pipelines</div>
+          <div class="hero-pill">Data Engineering</div>
+          <div class="hero-pill">Applied ML / LLMs</div>
+          <div class="hero-pill">Full-Stack &amp; Mobile</div>
         </div>
       </div>
 
       <p class="hero-blurb">
         Software engineer with an MS in Computer Science from UMass Amherst, focused on backend systems,
-        data pipelines, full-stack applications, and applied machine learning. I’ve built projects across
-        e-commerce, healthcare, analytics, and multimodal evaluation using Python, SQL, Django, React,
-        PyTorch, AWS, and modern web tooling.
+        data pipelines, full-stack applications, and applied machine learning. I've built projects across
+        fintech, cloud data platforms, LLM tooling, and mobile apps using Python, SQL, Java, C#, Django,
+        React, PyTorch, Azure/AWS, and modern web and mobile tooling.
       </p>
     </header>
 
@@ -662,8 +662,8 @@
 
         <ul class="about-list">
           <li>Building backend APIs, automation workflows, and data-heavy systems for real operational use cases.</li>
-          <li>Applying ML and NLP to practical problems in healthcare, analytics, and multimodal evaluation.</li>
-          <li>Developing full-stack tools with Django, Streamlit, and Shiny to make technical systems usable for end users.</li>
+          <li>Applying ML, NLP, and LLM techniques to practical problems in finance, security, and analytics.</li>
+          <li>Developing full-stack and mobile tools with Django, React, Streamlit, Swift, and Kotlin to make technical systems usable for end users.</li>
           <li>Interested in backend engineering, intelligent data products, and scalable software systems with measurable impact.</li>
         </ul>
       </div>
@@ -683,30 +683,41 @@
               Design and ship services, automation workflows, and REST APIs that support real users and operational systems.
             </p>
             <div class="skill-tags">
-              <span>Python</span><span>Django</span><span>FastAPI</span>
-              <span>REST APIs</span><span>SQL</span><span>PostgreSQL</span>
+              <span>Python</span><span>Java / Spring Boot</span><span>C# / .NET</span>
+              <span>Django</span><span>FastAPI</span><span>SQL / T-SQL</span>
             </div>
           </div>
 
           <div class="skill-block">
-            <h3>ML / NLP</h3>
+            <h3>ML / NLP / Applied AI</h3>
             <p>
-              Build models for tabular, image, and text data with attention to evaluation, usability, and deployment.
+              Build and align models across tabular, image, text, and LLM workloads, with attention to evaluation and deployment.
             </p>
             <div class="skill-tags">
               <span>PyTorch</span><span>scikit-learn</span><span>XGBoost</span>
-              <span>NLP</span><span>CNNs</span><span>Evaluation</span>
+              <span>NLP / Transformers</span><span>NVIDIA NeMo</span><span>LoRA / DPO</span>
             </div>
           </div>
 
           <div class="skill-block">
-            <h3>Data &amp; Full-Stack</h3>
+            <h3>Data &amp; Cloud</h3>
             <p>
-              Work end-to-end from ingestion and analytics to dashboards, apps, and lightweight deployment.
+              Work end-to-end from ingestion and ETL to analytics, dashboards, and cost-aware cloud architecture.
             </p>
             <div class="skill-tags">
-              <span>Pandas</span><span>NumPy</span><span>React</span>
-              <span>Streamlit</span><span>AWS</span><span>Docker</span>
+              <span>Pandas</span><span>NumPy</span><span>AWS (S3, Glue, Athena)</span>
+              <span>Azure Synapse</span><span>Docker</span><span>ETL</span>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h3>Full-Stack &amp; Mobile</h3>
+            <p>
+              Ship usable interfaces on top of backend and data systems, from web dashboards to native mobile apps.
+            </p>
+            <div class="skill-tags">
+              <span>React</span><span>Streamlit</span><span>Swift / SwiftUI</span>
+              <span>Kotlin / Jetpack Compose</span><span>Git</span>
             </div>
           </div>
         </div>
@@ -731,29 +742,52 @@
 
         <div class="resume-meta">
           <p><strong>Education:</strong> MS in Computer Science, University of Massachusetts Amherst.</p>
-          <p><strong>Skills:</strong> Python, SQL, Django, FastAPI, React, PyTorch, scikit-learn, XGBoost, Streamlit, AWS, Docker, Git.</p>
+          <p><strong>Skills:</strong> Python, Java, C#, SQL, Django, FastAPI, React, PyTorch, XGBoost, Azure, AWS, Docker, Git.</p>
         </div>
 
         <ul class="exp-list">
           <li>
-            <div class="exp-role">Wayfair – Technical Analyst Intern</div>
+            <div class="exp-role">
+              <a href="https://www.sap-ds.com/" target="_blank" rel="noopener noreferrer">SAPDS LLC</a> – ERP Systems Analyst
+            </div>
+            <div class="exp-meta">Remote (California), USA · July 2026 – Present</div>
             <div class="exp-body">
-              Engineered APIs and SQL analyses that helped reduce label-printing errors by about 20%,
-              improving fulfillment operations and delivery accuracy.
+              Analyzed business processes across purchasing, sales, inventory, A/P, and A/R workflows,
+              validating 12,000+ monthly records and documenting recurring risks and redesign opportunities
+              that helped reduce operational exceptions by 22%.
             </div>
           </li>
           <li>
-            <div class="exp-role">Leo1 – Full Stack Developer</div>
+            <div class="exp-role">
+              <a href="https://www.wayfair.com/" target="_blank" rel="noopener noreferrer">Wayfair</a> – Technical Analyst Intern
+            </div>
+            <div class="exp-meta">Boston, USA · June 2024 – Aug 2024</div>
             <div class="exp-body">
-              Built Django backends and automated audit pipelines to decrypt and process thousands of bank statements,
-              reducing manual review effort for finance operations.
+              Architected C# backend services and React components processing 150K+ daily inputs,
+              eliminating 40% of manual data exceptions while maintaining 99.8% system uptime and improving
+              data accuracy by 30%.
             </div>
           </li>
           <li>
-            <div class="exp-role">Dotsquares – ML Intern</div>
+            <div class="exp-role">
+              <a href="https://www.leo1.in/" target="_blank" rel="noopener noreferrer">Leo1 by Financepeer</a> – Software Engineer I, Full Stack Developer
+            </div>
+            <div class="exp-meta">Hyderabad, India · July 2022 – June 2023</div>
             <div class="exp-body">
-              Developed YOLOv3-based face-mask detection and ensemble models for targeted marketing use cases,
-              improving campaign performance.
+              Built automated backend workflows and data-ingestion pipelines that reduced fraudulent loan
+              approvals by 95%, and shipped a PyPDF2-based bank-statement decryption tool that freed 15
+              audit-team hours per week.
+            </div>
+          </li>
+          <li>
+            <div class="exp-role">
+              <a href="https://www.leo1.in/" target="_blank" rel="noopener noreferrer">Leo1 by Financepeer</a> – Associate, Software Engineer Intern
+            </div>
+            <div class="exp-meta">Hyderabad, India · Jan 2022 – June 2022</div>
+            <div class="exp-body">
+              Refined relational data models and batch query routines with Django across 50,000+ active
+              customers, and delivered 8 secure RESTful APIs driving $100K–$150K in operational cost
+              efficiencies across 12 client pipelines.
             </div>
           </li>
         </ul>
@@ -769,38 +803,138 @@
 
         <div class="projects-grid">
           <article class="project-card">
-            <div class="project-tech">BACKEND · NLP · ANALYTICS DASHBOARD</div>
+            <div class="project-tech">FINANCE · FORECASTING · ANALYTICS</div>
             <div class="project-title">
-              <a href="https://github.com/Kartikay77/nlp-dashboard" target="_blank" rel="noopener noreferrer">
-                NLP Dashboard
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                Banking FP&amp;A Analytics Engine
               </a>
             </div>
-            <div class="project-tech-stack">Python · FastAPI · React · NLP · Excel Export</div>
+            <div class="project-tech-stack">Python · Pandas · Time-Series Forecasting · Excel Automation</div>
             <p class="project-desc">
-              Built a full-stack NLP dashboard that ingests Gmail, Outlook, Teams, Jira, and PPT data,
-              extracts keywords and clustered phrases, and exports Excel-based reports for downstream analytics and decision support.
+              Automated FP&amp;A engine forecasting quarterly revenue (2.32–13.31% MAPE) and biweekly opex
+              across AAPL, MSFT, and NVDA, cutting manual consolidation workload by ~80% and accelerating
+              insight turnaround by 3–5×.
             </p>
             <div class="project-links">
-              <a class="btn-ghost" href="https://github.com/Kartikay77/nlp-dashboard" target="_blank" rel="noopener noreferrer">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
                 <span>🔗</span> GitHub
               </a>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-tech">DATA ENGINEERING · CLOUD · ANALYTICS</div>
+            <div class="project-tech">SECURITY · LLM · DATA PRIVACY</div>
+            <div class="project-title">
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                LLM-DLP Redaction System (DataShield AI)
+              </a>
+            </div>
+            <div class="project-tech-stack">Python · Transformers · NER · Streamlit · Policy Enforcement</div>
+            <p class="project-desc">
+              Transformer-powered Data Loss Prevention pipeline achieving 98% NER precision across 15+
+              sensitive entity classes, processing 1K+ records/min with LLM-driven remediation and real-time
+              alerting.
+            </p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tech">DATA ENGINEERING · AWS · ETL</div>
+            <div class="project-title">
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                Audio Analytics Pipeline (AWS)
+              </a>
+            </div>
+            <div class="project-tech-stack">Python · AWS (S3, Glue, Athena) · Logistic Regression</div>
+            <p class="project-desc">
+              AWS-based ETL pipeline processing 1.2M+ streaming records daily, with a listener-completion
+              model reaching 85.4% accuracy (0.91 ROC-AUC) and 3× faster query latency through optimized SQL.
+            </p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tech">DATA ENGINEERING · CLOUD · LAKEHOUSE</div>
             <div class="project-title">
               <a href="https://github.com/Kartikay77/azure-health-telemetry-pipeline" target="_blank" rel="noopener noreferrer">
                 Azure Health Telemetry Pipeline
               </a>
             </div>
-            <div class="project-tech-stack">Azure · Data Pipeline · Analytics · Reporting</div>
+            <div class="project-tech-stack">Azure Synapse · ADLS Gen2 · T-SQL · Serverless SQL Pools</div>
             <p class="project-desc">
-              Designed a cloud-based telemetry pipeline for health data ingestion, transformation, and reporting,
-              highlighting data engineering, analytics workflows, and modern cloud architecture patterns.
+              Serverless data lakehouse querying raw health telemetry directly from ADLS Gen2, eliminating
+              3+ ETL stages, cutting infrastructure costs ~95%, and achieving sub-second latency on 14+
+              clinical attributes.
             </p>
             <div class="project-links">
               <a class="btn-ghost" href="https://github.com/Kartikay77/azure-health-telemetry-pipeline" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tech">LLM ALIGNMENT · RLHF · GPU</div>
+            <div class="project-title">
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                Llama-3 Alignment with DPO &amp; NVIDIA NeMo
+              </a>
+            </div>
+            <div class="project-tech-stack">NVIDIA NeMo · PyTorch · LoRA · CUDA</div>
+            <p class="project-desc">
+              Fine-tuned Llama-3-8B with Direct Preference Optimization on 5,000+ preference samples,
+              improving instruction-following win-rate ~18% on Anthropic-HH while cutting VRAM usage 40%
+              via LoRA and mixed precision.
+            </p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tech">BACKEND · JAVA · SPRING BOOT</div>
+            <div class="project-title">
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                StreamHub – Streaming Platform Backend
+              </a>
+            </div>
+            <div class="project-tech-stack">Java 17 · Spring Boot · MySQL · JWT</div>
+            <p class="project-desc">
+              Subscription streaming backend with 10+ REST APIs for auth, discovery, favorites, and watch
+              history, backed by MySQL via Spring Data JPA/Hibernate and validated end-to-end with Swagger.
+            </p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span> GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-tech">FULL-STACK · NLP · ANALYTICS DASHBOARD</div>
+            <div class="project-title">
+              <a href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
+                NLP Access Dashboard
+              </a>
+            </div>
+            <div class="project-tech-stack">React · FastAPI · Fuzzy Matching · Clustering</div>
+            <p class="project-desc">
+              Internal analytics dashboard turning unstructured text into decision-ready signals — top
+              keywords/bigrams, fuzzy-matched phrase groups, and lightweight 2-gram theme clustering without
+              heavyweight ML dependencies.
+            </p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/Kartikay77" target="_blank" rel="noopener noreferrer">
                 <span>🔗</span> GitHub
               </a>
             </div>
@@ -830,76 +964,6 @@
               <img src="Media/Doctor_IG.png" alt="Generated doctor image" class="project-img" loading="lazy" />
               <img src="Media/LSTM_Caption_Doctor.png" alt="LSTM caption example" class="project-img" loading="lazy" />
               <img src="Media/Graphs.png" alt="Evaluation graphs" class="project-img" loading="lazy" />
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tech">COMPUTER VISION · HEALTHCARE</div>
-            <div class="project-title">
-              <a href="https://github.com/Kartikay77/Image-malaria-prediction" target="_blank" rel="noopener noreferrer">
-                Malaria Cell Classification
-              </a>
-            </div>
-            <div class="project-tech-stack">Python · CNN · Streamlit · Image Classification</div>
-            <p class="project-desc">
-              Built a CNN on microscopy images to classify parasitized vs. uninfected cells, achieving
-              <strong>96% test accuracy</strong> and deploying the model as an interactive Streamlit web app.
-            </p>
-            <div class="project-links">
-              <a class="btn-ghost" href="https://github.com/Kartikay77/Image-malaria-prediction" target="_blank" rel="noopener noreferrer">
-                <span>🔗</span> GitHub
-              </a>
-              <a class="btn-ghost" href="https://image-malaria-prediction-fe64epjzudmvaph7edmjs8.streamlit.app/" target="_blank" rel="noopener noreferrer">
-                <span>🚀</span> Live App
-              </a>
-            </div>
-            <div class="project-images">
-              <img src="Media/Malaria_Cell_1.png" alt="Parasitized cell" class="project-img" loading="lazy" />
-              <img src="Media/Malaria_Cell_2.png" alt="Uninfected cell" class="project-img" loading="lazy" />
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tech">TABULAR ML · R &amp; PYTHON</div>
-            <div class="project-title">
-              <a href="https://github.com/Kartikay77/Heart-disease-analysis-and-prediction-system" target="_blank" rel="noopener noreferrer">
-                Heart Disease Prediction
-              </a>
-            </div>
-            <div class="project-tech-stack">R · Python · Shiny · Streamlit · Tableau</div>
-            <p class="project-desc">
-              End-to-end risk prediction system combining R, Python, and dashboarding tools, with Shiny and Streamlit
-              front ends for interactive healthcare analytics.
-            </p>
-            <div class="project-links">
-              <a class="btn-ghost" href="https://github.com/Kartikay77/Heart-disease-analysis-and-prediction-system" target="_blank" rel="noopener noreferrer">
-                <span>🔗</span> GitHub
-              </a>
-              <a class="btn-ghost" href="https://kw15u2-kartikay-gupta.shinyapps.io/heart_mian_csv/" target="_blank" rel="noopener noreferrer">
-                <span>❤️</span> Shiny App
-              </a>
-              <a class="btn-ghost" href="https://heart-predictor-cpikdqpgdxrctuiebvgjzu.streamlit.app/" target="_blank" rel="noopener noreferrer">
-                <span>🚀</span> Streamlit App
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-tech">REINFORCEMENT LEARNING</div>
-            <div class="project-title">
-              <a href="https://github.com/Kartikay77/REINFORCE-with-Baseline-Semi-Gradient-N-Step-SARSA-on-different-environments" target="_blank" rel="noopener noreferrer">
-                REINFORCE &amp; N-Step SARSA Experiments
-              </a>
-            </div>
-            <div class="project-tech-stack">Python · RL · GridWorld · CartPole · MountainCar</div>
-            <p class="project-desc">
-              Implemented REINFORCE with baseline and semi-gradient N-Step SARSA across GridWorld,
-              MountainCar, and CartPole, improving convergence by about <strong>20%</strong> through tuning and learning-curve analysis.
-            </p>
-            <div class="project-links">
-              <a class="btn-ghost" href="https://github.com/Kartikay77/REINFORCE-with-Baseline-Semi-Gradient-N-Step-SARSA-on-different-environments" target="_blank" rel="noopener noreferrer">
-                <span>🔗</span> GitHub
-              </a>
             </div>
           </article>
         </div>
